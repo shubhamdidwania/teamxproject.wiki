@@ -10,3 +10,4 @@ Wide:27 mm
 6)electronic components like diodes,led,resistors etc.
 7) wires
 8)laser cutting the chasis part
+9)half bread board
